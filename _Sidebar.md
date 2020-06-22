@@ -1,4 +1,4 @@
-## Proyecto 1:
+## Proyecto 2:
 ### Descripción del problema:
 * Descripción del proyecto
 ### Planificación y administración del proyecto:
