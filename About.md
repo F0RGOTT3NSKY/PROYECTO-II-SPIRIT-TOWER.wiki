@@ -23,7 +23,7 @@
 
 **Estudiantes:**
 * Adrian Gomez Garro 2019219617
-* Marco Rivera Serrano 
+* Marco Rivera Serrano 2018118206
 ---
 
 ****Cartago, CR.****
