@@ -32,4 +32,3 @@
   + Definir movimiento (Caminar y Correr)
   + Atacar
   + Defender
-  + 
