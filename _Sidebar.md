@@ -12,6 +12,6 @@
 ### Estructuras | Algoritmos desarrollados:
 * [Estructuras | Algoritmos](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Algoritmos-Desarrollados)
 ### Bugs:
-* Lista de Bugs
+* [Lista de Bugs](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/projects/5)
 ### About:
 * Spirit Tower: [About](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/About)
