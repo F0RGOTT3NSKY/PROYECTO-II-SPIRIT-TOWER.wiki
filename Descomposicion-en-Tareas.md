@@ -24,3 +24,12 @@
   + Crear Sprite
   + Definir Ruta de patrulla
   + Congelar espectro
+* Como usuario quiero controlar a un personaje 
+  + Crear Sprites
+  + Definir Movimientos
+  + Definir Puntaje
+  + Definir Vidas
+  + Definir movimiento (Caminar y Correr)
+  + Atacar
+  + Defender
+  + 
