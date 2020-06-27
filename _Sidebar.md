@@ -1,6 +1,6 @@
 ## Proyecto 2:
 ### Descripción del problema:
-* Descripción del proyecto
+* [Descripción del Proyecto](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Descripci%C3%B3n-del-Proyecto)
 ### Planificación y administración del proyecto:
 * Lista de features
 * Historias de usuario | Criticalidad
