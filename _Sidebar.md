@@ -14,4 +14,4 @@
 ### Bugs:
 * Lista de Bugs
 ### About:
-* About
+* Spirit Tower: [About](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/About)
