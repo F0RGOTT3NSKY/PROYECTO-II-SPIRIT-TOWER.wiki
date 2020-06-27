@@ -24,6 +24,7 @@
 **Estudiantes:**
 * Adrian Gomez Garro 2019219617
 * Marco Rivera Serrano 2018118206
+* Dennis Jiménez Campos 2017108007
 ---
 
 ****Cartago, CR.****
