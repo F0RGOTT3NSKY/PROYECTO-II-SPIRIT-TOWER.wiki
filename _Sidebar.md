@@ -3,8 +3,8 @@
 * [Descripción del Proyecto](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Descripci%C3%B3n-del-Proyecto)
 ### Planificación y administración del proyecto:
 * Lista de features
-* Historias de usuario | Criticalidad
-* Plan de Iteraciones
+* [Historias de usuario | Criticalidad](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/projects/1)
+* [Plan de Iteraciones](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/projects/2)
 * Descomposicion en Tareas
 * Asignacion de Tareas
 ### Diagrama de clases:
