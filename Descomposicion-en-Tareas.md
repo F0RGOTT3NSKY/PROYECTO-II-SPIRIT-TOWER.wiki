@@ -50,3 +50,14 @@
   + Colocar trampas
   + Definir punto de aparicion por piso
   + Definir punto de salida del piso
+* Como usuario quiero que haya trampas en cada piso
+  + Crear Sprites
+  + Definir funciones
+  + Definir posicion
+  + Definir rango de accion
+* Como usuario quiero poder recolectar vidas y tesoros de jarrones y cofres
+  + Crear Sprites
+  + Definir Posicion
+  + Hacer jarrones rompibles
+  + Permitir interaccion con cofres/Hacer cofres rompibles
+  + Añadir tesoro/Curar al jugador
