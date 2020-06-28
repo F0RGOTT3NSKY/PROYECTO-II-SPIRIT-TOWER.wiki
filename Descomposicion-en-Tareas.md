@@ -45,6 +45,7 @@
   + Definir limites
   + Definir areas transitables
   + Definir zonas seguras
+  + Definir zonas oscuras
   + Colocar enemigos
   + Colocar tesoros
   + Colocar trampas
