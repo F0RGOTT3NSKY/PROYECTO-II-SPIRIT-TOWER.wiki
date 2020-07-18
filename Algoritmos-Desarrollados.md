@@ -1,16 +1,16 @@
 # Jugador
 El jugador se mueve a través del escenario de forma animada usando las teclas de dirección, además puede usar su espada para atacar a los espectros, ojos y ratascon la tecla V , bloquear ataques y bolas de fuego con la tecla C y puede correr con la tecla B.
 # Enemigos
-Los enemigos tienen una ruta de patrullaje al cual recorren en cierto orden, cuando el jugador entra en sus zona de visión, estos lo perseguirán. Si el jugador se encuentra en una zona segura, estos no pueden acceder y volveran a sus rutas de patrullaje.
+Los enemigos tienen una ruta de patrullaje al cual recorren en cierto orden, cuando el jugador entra en sus zona de visión, estos lo perseguirán utilizando pathfinding. Si el jugador se encuentra en una zona segura, estos no pueden acceder y volveran a sus rutas de patrullaje.
 
 ## Espectro Gris
 Este espectro es el predeterminado, no tiene nada en especial.
 
 ## Espectro rojo
-Este puede iluminar zonas oscuras y lanzar bolas de fuego.
+Este puede iluminar zonas oscuras y lanzar bolas de fuego utilizando animaciones y métodos para realizar daño.
 
 ## Espectro azul
-Este puede teletransportarse cerda de un ojo espectral.
+Este puede teletransportarse cerca de un ojo espectral seleccioando un punto al azar (válido).
 
 ## Ratas
 Las ratas caminan por el escenario haciendo pathfinding entre diversos puntos del mapa de forma aleatoria. Posee animaciones para caminar y morir. El daño que causan las ratas al jugador lo hacen por medio de contacto y no por ataque
