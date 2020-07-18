@@ -1,6 +1,10 @@
 # Jugador
-
+El jugador se mueve a través del escenario de forma animada usando las teclas de dirección, además puede usar su espada para atacar a los espectros, ojos y ratascon la tecla V , bloquear ataques y bolas de fuego con la tecla C y puede correr con la tecla B.
 # Enemigos
+## Ratas
+Las ratas caminan por el escenario haciendo pathfinding entre diversos puntos del mapa de forma aleatoria. Posee animaciones para caminar y morir. El daño que causan las ratas al jugador lo hacen por medio de contacto y no por ataque
+## Ojos Espectrales
+Los ojos espectrales son vigías estáticos con un rango de visión (Field of View) que, al ser cruzado, activa una alarma sonora que provoca que los espectros azules se teletransporten a él. No posee animaciones
 ## Field of View
 La clase de campo de visión se encarga de verificar en cada frame si el jugador se encuentra en el área cercana al enemigo para enviar a la clase de Pathfinding los parámetros del jugador.
 
