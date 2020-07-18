@@ -10,7 +10,7 @@
 * [Descomposicion en Tareas](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Descomposicion-en-Tareas)
 * [Asignación de Tareas](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/projects/3)
 ### Diagramas:
-* [Diagrama de Clase](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Diagrama-de-Clases)
+* [Diagrama de Clases](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Diagrama-de-Clases)
 * [Diagrama de Arquitectura](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Diagrama-de-Arquitectura)
 ### Estructuras | Algoritmos desarrollados:
 * [Estructuras | Algoritmos](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/wiki/Algoritmos-Desarrollados)
