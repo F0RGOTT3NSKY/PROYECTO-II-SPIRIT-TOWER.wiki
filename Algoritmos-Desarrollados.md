@@ -14,6 +14,7 @@ Las clases de Traps:
 * FireTrap
 * TaserTrap
 * SpikeTrap
+
 Se encargan de activar las animaciones de las trampas y su respectivo sonido, además si se detecta la colisión del jugador con la trampa se envían parámetros a la clase Jugador para que se le quite vida o muera.
 
 ## Nivel Finalizado
