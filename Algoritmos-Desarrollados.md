@@ -1,6 +1,7 @@
 # Jugador
 El jugador se mueve a través del escenario de forma animada usando las teclas de dirección, además puede usar su espada para atacar a los espectros, ojos y ratascon la tecla V , bloquear ataques y bolas de fuego con la tecla C y puede correr con la tecla B.
 # Enemigos
+Los enemigos tienen una ruta de patrullaje al cual recorren en cierto orden, cuando el jugador entra en sus zona de visión, estos lo perseguirán. Si el jugador se encuentra en una zona segura, estos no pueden acceder y volveran a sus rutas de patrullaje.
 ## Ratas
 Las ratas caminan por el escenario haciendo pathfinding entre diversos puntos del mapa de forma aleatoria. Posee animaciones para caminar y morir. El daño que causan las ratas al jugador lo hacen por medio de contacto y no por ataque
 ## Ojos Espectrales
@@ -14,7 +15,6 @@ Las clases de Traps:
 * FireTrap
 * TaserTrap
 * SpikeTrap
-
 Se encargan de activar las animaciones de las trampas y su respectivo sonido, además si se detecta la colisión del jugador con la trampa se envían parámetros a la clase Jugador para que se le quite vida o muera.
 
 ## Nivel Finalizado
