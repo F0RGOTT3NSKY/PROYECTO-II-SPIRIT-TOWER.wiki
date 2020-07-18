@@ -1,1 +1,1 @@
-a
+![Class Diagram](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER/blob/master/Wiki/Diagrama%20de%20Clases.png)
